@@ -2,14 +2,22 @@
 ---
 * Author: Minxi Jiang
 * Version: 2.0
-* Date: lastly updated on 6/9/2024
+* Date: lastly updated on 11/12/2025
 ---
 
 ## Overview
-This repository contains a comprehensive multiomics analysis pipeline tailored for mixed-culture fermentation studies. The pipeline encompasses the analysis of 16S rRNA gene, metagenomics, and metatranscriptomics data. It outputs community-level alpha diversity (Shannon diversity and evenness), beta-diversity (Bray-Curtis matrix), and PCoA plots of samples. Additionally, it includes RDA analysis for assessing the environmental impact on community structure. 
+This repository provides an integrated multi-omics analysis pipeline tailored for mixed-culture fermentation microbiome studies. The workflow supports 16S rRNA gene, metagenomic, and metatranscriptomic data, enabling comprehensive taxonomic, functional, and metabolic profiling.
+
+The 16S module performs quality control, denoising (via DADA2 or QIIME2), OTU/ASV table generation, taxonomic annotation, and diversity analysis—including alpha diversity (Shannon, evenness), beta diversity (Bray–Curtis dissimilarity), and PCoA visualization. It also supports redundancy and relative abundance analyses for community composition comparison.
+
+The metagenome and metatranscriptome modules include quality filtering, rRNA read removal, assembly (MEGAHIT, SPAdes), binning (metaWRAP), and MAG quality assessment (CheckM). Downstream analyses cover gene prediction and translation (Prodigal, Prokka), taxonomic and functional annotation (GTDB-Tk, KEGG, eggNOG, CAZy), pangenomic and domain analyses (Anvi’o, InterProScan, dbCAN3), and functional prediction (AlphaFold2).
+
+Finally, expression levels and reconstructed metabolic pathways are visualized using KEGG mapping and custom Python/R workflows, integrating multi-omics layers to link microbial functions with fermentation performance and environmental parameters (e.g., via RDA).
 
 ---
-![Multiomics analysis pipeline](https://github.com/mj2770/Multiomics-analysis-for-mixed-culture-fermentation/blob/main/Analysis_pipeline_v1-02.png)
+<img width="2006" height="868" alt="image" src="https://github.com/user-attachments/assets/50f76557-0492-4270-ac42-fe145364b2cf" />
+
+<img width="1594" height="750" alt="image" src="https://github.com/user-attachments/assets/6e233204-68b4-487b-b60e-13d538b7d592" />
 
 
 ## Key Features
@@ -20,10 +28,7 @@ This repository contains a comprehensive multiomics analysis pipeline tailored f
 - **Metatranscriptomics Analysis**:
   - **Global functional analysis**: Using eggNOG functional categories.
   - **Acidification pathway analysis**: Custom curated database for acidification metabolic pathways.
-- **Integration**:
-  - **RefSeq annotation**: Tracking enzyme function contribution and potential origin.
-  - **Genus-level pathway tracking**: Analysis of acidification-related pathways.
-  - **Cross-feeding analysis**: Flux-balance based metabolic model to propose and validate inter-genus interactions.
+
 
 ## Publications
 This pipeline has been applied in the following two studies:
