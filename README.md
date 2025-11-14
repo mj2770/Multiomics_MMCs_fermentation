@@ -33,7 +33,7 @@ Finally, expression levels and reconstructed metabolic pathways are visualized u
 ## Publications
 This pipeline has been applied in the following two studies:
 1. [Paper Title 1](https://www.sciencedirect.com/science/article/pii/S0960852423014979?via%3Dihub)
-2. [Paper Title 2](10.1101/2023.05.23.541846)
+2. [Paper Title 2]in preperation
 
 
 
