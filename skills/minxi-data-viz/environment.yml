@@ -1,0 +1,17 @@
+name: minxi-data-viz
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - matplotlib>=3.8,<4
+  - numpy>=1.26,<3
+  - pandas>=2,<3
+  - seaborn>=0.13,<1
+  - pyyaml>=6,<7
+  - pillow>=10
+  - pypdf>=5
+  - r-base>=4.3
+  - r-ggplot2
+  - r-yaml
+  - r-svglite
+  - r-ragg

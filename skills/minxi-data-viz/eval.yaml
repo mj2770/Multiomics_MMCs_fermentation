@@ -1,0 +1,14 @@
+# Human-readable acceptance cases, not an agent-specific test runner.
+cases:
+  - id: kinetics
+    request: Plot nitrate and nitrite over time from replicate data.
+    checks: [actual_time_spacing, named_colors, uncertainty_labeled, reproducible_code, png_pdf_svg]
+  - id: ordination
+    request: Visualize supplied PCoA coordinates by substrate.
+    checks: [fixed_group_colors, correct_axis_labels, no_invented_variance, visible_points]
+  - id: restyle
+    request: Match a previous manuscript figure without changing data.
+    checks: [same_values, consistent_style, source_preserved, no_clipping]
+  - id: cross_language
+    request: Reproduce a Python figure in R.
+    checks: [same_named_palette, matching_medium, same_units, same_dimensions]

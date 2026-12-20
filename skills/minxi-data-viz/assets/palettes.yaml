@@ -1,0 +1,14 @@
+# Shared semantic colors; customize project mappings explicitly, never by row order.
+neutral: ["#333333", "#7A7A7A", "#A8A8A8", "#555555"]
+categorical: ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#E69F00", "#56B4E9", "#332288", "#999999"]
+editorial: ["#2F6F73", "#A54F6F", "#3D475F", "#BCA24F", "#3C8D65"]
+substrate:
+  Fresh: "#D55E00"
+  Recycled: "#0072B2"
+  Acetate: "#009E73"
+  Control: "#7A7A7A"
+nitrogen:
+  NO3: "#0072B2"
+  NO2: "#D55E00"
+  NH4: "#CC79A7"
+  N2O: "#009E73"

@@ -1,0 +1,11 @@
+# Figure QC
+- [ ] Values, units, signs, transformations, groups, sample counts and replicate identities match source data.
+- [ ] Independent replication, estimator, uncertainty type and sample size are stated; significance marks trace to tests and multiple-testing correction where needed.
+- [ ] Missing/censored values are distinguished from zero; no invented points or undisclosed smoothing.
+- [ ] Figure type, scales and comparisons are honest; bars representing magnitude use zero baseline.
+- [ ] Same groups use the same colors in related panels; grayscale and contrast checked with redundant encodings.
+- [ ] Type legible at actual output size, no clipped labels, overlapping annotations or misleading whitespace; axes, units and panel letters clear.
+- [ ] Manuscript figures omit redundant in-plot titles; caption explains methods and uncertainty.
+- [ ] PNG, PDF, SVG open correctly and match intended physical dimensions; raster resolution checked, no vector claim for embedded raster.
+- [ ] Plot code, input identifiers, palette mapping, environment and transformations retained.
+- [ ] Verify current official venue requirements, including font, size and supported file types, before submission.
