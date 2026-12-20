@@ -12,3 +12,33 @@ nitrogen:
   NO2: "#D55E00"
   NH4: "#CC79A7"
   N2O: "#009E73"
+
+# Muted reference-inspired fills (approximate, not sampled from source artwork).
+soft_categorical: ["#98CBAD", "#FF9565", "#B0B0B0", "#82ADD0", "#B79BC8", "#D4B76E"]
+wastewater_method:
+  PMG: "#98CBAD"
+  "IP+DNase": "#FF9565"
+wastewater_method_line:
+  PMG: "#3B8060"
+  "IP+DNase": "#C45428"
+influenza_subtype:
+  H1N1: "#98CBAD"
+  H3N2: "#FF9565"
+  H5N1: "#B0B0B0"
+
+# Approved defaults for new figures; original substrate/nitrogen maps remain available for established projects.
+soft_substrate:
+  Fresh: "#98CBAD"
+  Recycled: "#FF9565"
+  Acetate: "#82ADD0"
+  Control: "#B0B0B0"
+soft_nitrogen_fill:
+  NO3: "#82ADD0"
+  NO2: "#FF9565"
+soft_nitrogen_line:
+  NO3: "#326C98"
+  NO2: "#C45428"
+soft_taxa_example:
+  "Taxon A": "#98CBAD"
+  "Taxon B": "#FF9565"
+  "Taxon C": "#B0B0B0"

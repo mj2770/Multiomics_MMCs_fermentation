@@ -6,11 +6,11 @@ Create the environment with `conda env create -f environment.yml`; activate it. 
 
 Run from this folder:
 ```sh
-python scripts/export_figures.py --out build
+python scripts/export_figures.py --out build --medium both
 python scripts/validate_figures.py build/gallery
 ```
-The bundled [gallery](examples/gallery/gallery.svg) uses deterministic **synthetic** data; it is not experimental evidence. The demo script exports all three formats. Do not commit real private data to this public repository.
+The bundled [gallery](examples/gallery/gallery.svg) uses deterministic **synthetic** data; it is not experimental evidence. The demo script exports PNG (600 DPI), PDF and SVG, with one six-panel Word gallery and three two-panel slide figures. The approved default uses muted fills, selective bold panel headings, thin grey grids, dark marker outlines and transparent uncertainty bands. See [visual style](references/visual_style.md) and [palettes](references/palettes.md). Do not commit real private data to this public repository.
 
-This is a GitHub-hosted skill folder, not an automatically installed personal ChatGPT skill. To use it in another agent, load its SKILL.md and associated files using that agent's skill mechanism, or import the style functions directly.
+This portable folder can be used independently or installed as a personal ChatGPT skill. To use it in another agent, load its SKILL.md and associated files using that agent's skill mechanism, or import the style functions directly.
 
 Gallery panels: (a) synthetic nitrogen kinetics with illustrative error magnitudes (not estimated SD or CI), (b) synthetic coordinate scatter (not a fitted PCoA), (c) simulated standardized heatmap, (d) synthetic individual growth-rate values and boxplots, (e) simulated relative abundances, and (f) illustrative tree geometry (not an inferred phylogeny).

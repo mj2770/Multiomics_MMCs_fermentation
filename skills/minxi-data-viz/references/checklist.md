@@ -5,6 +5,8 @@
 - [ ] Figure type, scales and comparisons are honest; bars representing magnitude use zero baseline.
 - [ ] Same groups use the same colors in related panels; grayscale and contrast checked with redundant encodings.
 - [ ] Type legible at actual output size, no clipped labels, overlapping annotations or misleading whitespace; axes, units and panel letters clear.
+- [ ] Bold titles and panel letters, regular axes/ticks/legend; use medium-specific sizes; no more than two independent plots per slide.
+- [ ] Check pastel fill contrast, labeled continuous color scale and meaningful midpoint; gridlines and outlines do not obscure data.
 - [ ] Manuscript figures omit redundant in-plot titles; caption explains methods and uncertainty.
 - [ ] PNG, PDF, SVG open correctly and match intended physical dimensions; raster resolution checked, no vector claim for embedded raster.
 - [ ] Plot code, input identifiers, palette mapping, environment and transformations retained.

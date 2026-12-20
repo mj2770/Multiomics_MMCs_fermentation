@@ -1,0 +1,15 @@
+interface:
+  display_name: minxi data viz
+  short_description: Create, restyle, or review reproducible publication-quality quantitative
+    figures using Python Matplotlib/Seaborn or R ggplot2, especially microbial ecology,
+    multi-omics, fermentation, growth and denitrification kinetics, ordination, differential
+    abundance, heatmaps, phylogeny, and machine learning results.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

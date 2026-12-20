@@ -12,3 +12,6 @@ cases:
   - id: cross_language
     request: Reproduce a Python figure in R.
     checks: [same_named_palette, matching_medium, same_units, same_dimensions]
+  - id: approved_style
+    request: Plot a new six-panel manuscript figure and PowerPoint version using Minxi's approved style.
+    checks: [muted_palette, bold_titles_and_panel_letters, regular_axes_and_legend, reference_grid_where_useful, max_two_panels_per_slide, png_pdf_svg]
